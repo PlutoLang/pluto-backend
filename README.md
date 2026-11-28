@@ -34,3 +34,12 @@ This file extension indicates that the file should be processed by [pluto-templa
 ```
 
 See also: [example.plutw](example.plutw).
+
+## Docker
+
+You can test this project with Docker; run:
+```
+docker build -t pluto-backend .
+docker run --rm -it -p 8080:80 pluto-backend
+```
+Then visit: <http://localhost:8080/example.plutw>
