@@ -25,7 +25,7 @@ typedef int (*lua_CFunction) (lua_State *L);
 
 lua_State *(luaL_newstate) (void);
 void (lua_close) (lua_State *L);
-void (luaL_openlibs) (lua_State *L);
+void (luaL_openselectedlibs) (lua_State *L, int load, int preload);
 int (luaL_loadbufferx) (lua_State *L, const char *buff, size_t sz, const char *name, const char *mode);
 void  (lua_callk) (lua_State *L, int nargs, int nresults, void *ctx, void *k);
 void        (lua_pushinteger) (lua_State *L, long long n);
@@ -46,7 +46,7 @@ $nullptr = $lib->cast("void*", 0);
 
 // Create new lua_State
 $lua = $lib->luaL_newstate();
-$lib->luaL_openlibs($lua);
+$lib->luaL_openselectedlibs($lua, 1023, -1);
 
 // Utility functions
 if (!function_exists("array_is_list"))
