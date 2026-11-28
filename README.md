@@ -1,5 +1,7 @@
-## Apache Configuration
+## Setup
 
+1. [Install Pluto](https://pluto-lang.org/docs/Getting%20Started#apt-repository) to make `libpluto.so` available.
+2. Update your Apache2 config, e.g.:
 ```
 <VirtualHost *:80>
 	ServerName YOUR_DOMAIN_HERE
